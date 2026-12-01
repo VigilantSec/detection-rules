@@ -80,7 +80,7 @@ tags = [
     "Resources: Investigation Guide",
     "Rule Type: ES|QL",
     "Platform: Entra ID",
-    "Profile: Beta"
+    "Profile: Beta",
     "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
