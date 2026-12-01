@@ -69,7 +69,7 @@ tags = [
     "Rule Type: ES|QL",
     "Platform: Windows",
     "Platform: macOS",
-    "Platform: Linux"
+    "Platform: Linux",
     "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
