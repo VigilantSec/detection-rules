@@ -69,7 +69,9 @@ tags = [
     "Rule Type: Custom Query (KQL)",
     "Tactic: Discovery",
     "Resources: Investigation Guide",
-    "vigilant.unreviewed",
+    "vigilant.alerting.recon",
+    "vigilant.alerting.passthrough",
+    "vigilant.prefilter.trusted_ip",
 ]
 timestamp_override = "event.ingested"
 type = "query"

@@ -1,7 +1,7 @@
 [metadata]
 creation_date = "2024/08/26"
 maturity = "production"
-updated_date = "2026/09/18"
+updated_date = "2026/12/01"
 
 [rule]
 author = ["Elastic"]
@@ -116,6 +116,7 @@ from logs-aws.cloudtrail-* METADATA _id, _version, _index
 | keep
     Esql.time_window_date_trunc,
     aws.cloudtrail.user_identity.arn,
+    user.id,
     cloud.region,
     Esql.aws_cloudtrail_request_parameters_service_code,
     Esql.aws_cloudtrail_request_parameters_quota_code,
@@ -143,7 +144,7 @@ from logs-aws.cloudtrail-* METADATA _id, _version, _index
     Esql.source_as_organization_name_values = VALUES(source.as.organization.name),
     Esql.cloud_region_values = VALUES(cloud.region),
     Esql.data_stream_namespace_values = VALUES(data_stream.namespace)
-  by Esql.time_window_date_trunc, aws.cloudtrail.user_identity.arn
+  by Esql.time_window_date_trunc, aws.cloudtrail.user_identity.arn, user.id
 
 // filter for API calls in more than 10 regions within the 30-second window
 | where

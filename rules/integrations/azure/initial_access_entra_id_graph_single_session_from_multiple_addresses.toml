@@ -2,7 +2,7 @@
 creation_date = "2025/05/08"
 integration = ["azure"]
 maturity = "production"
-updated_date = "2026/09/18"
+updated_date = "2026/12/01"
 
 [rule]
 author = ["Elastic"]
@@ -149,6 +149,7 @@ from logs-azure.signinlogs-*, logs-azure.graphactivitylogs-* metadata _id, _vers
 
 | keep
     Esql.azure_signinlogs_properties_session_id_coalesce,
+    user.id,
     Esql.source_ip,
     Esql.@timestamp,
     Esql.event_type_case,
@@ -187,7 +188,8 @@ from logs-azure.signinlogs-*, logs-azure.graphactivitylogs-* metadata _id, _vers
   by
     Esql.azure_signinlogs_properties_session_id_coalesce,
     Esql.azure_signinlogs_properties_app_id_coalesce,
-    Esql.azure_signinlogs_properties_user_id_coalesce
+    Esql.azure_signinlogs_properties_user_id_coalesce,
+    user.id
 
 | eval
     Esql.event_signin_to_graph_delay_minutes_date_diff = date_diff("minutes", Esql.signin_time_min, Esql.graph_time_min),

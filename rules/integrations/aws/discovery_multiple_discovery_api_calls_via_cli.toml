@@ -4,7 +4,7 @@ integration = ["aws"]
 maturity = "production"
 min_stack_comments = "Changing min stack to 9.3.0, the latest minimum supported version for 9.X releases."
 min_stack_version = "9.3.0"
-updated_date = "2026/09/18"
+updated_date = "2026/12/01"
 
 [rule]
 author = ["Elastic"]
@@ -200,6 +200,7 @@ from logs-aws.cloudtrail-* metadata _id, _version, _index
     Esql.time_window_date_trunc, 
     event.action, 
     aws.cloudtrail.user_identity.arn, 
+    user.id, 
     aws.cloudtrail.user_identity.type, 
     aws.cloudtrail.user_identity.access_key_id, 
     source.ip, 
@@ -224,13 +225,14 @@ from logs-aws.cloudtrail-* metadata _id, _version, _index
     Esql.source_as_organization_name_values = VALUES(source.as.organization.name),
     Esql.cloud_region_values = VALUES(cloud.region),
     Esql.data_stream_namespace_values = VALUES(data_stream.namespace)
-  by Esql.time_window_date_trunc, aws.cloudtrail.user_identity.arn
+  by Esql.time_window_date_trunc, aws.cloudtrail.user_identity.arn, user.id
 
 // filter for more than 5 unique API calls per 10s window
 | where Esql.event_action_count_distinct > 5
 
 | keep
     aws.cloudtrail.user_identity.arn,
+    user.id,
     Esql.time_window_date_trunc,
     Esql.event_action_count_distinct,
     Esql.event_action_values,

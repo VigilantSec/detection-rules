@@ -2,7 +2,7 @@
 creation_date = "2023/11/18"
 integration = ["okta"]
 maturity = "production"
-updated_date = "2026/10/06"
+updated_date = "2026/12/01"
 
 [rule]
 author = ["Elastic"]
@@ -98,10 +98,13 @@ from logs-okta*
     okta.actor.id,
     okta.actor.alternate_id,
     event.outcome,
-    client.geo.country_name
+    client.geo.country_name,
+    user.name,
+    user.id,
+    user.email
 | stats
     Esql.client_geo_country_name_count_distinct = count_distinct(client.geo.country_name)
-    by okta.actor.id, okta.actor.alternate_id
+    by okta.actor.id, okta.actor.alternate_id, user.name, user.id, user.email
 | where
     Esql.client_geo_country_name_count_distinct >= 2
 | sort
