@@ -136,6 +136,7 @@ tags = [
     "Service: AWS RDS",
     "vigilant.alerting.exfil",
     "vigilant.alerting.passthrough",
+    "vigilant.prefilter.trusted_ip",
 ]
 timestamp_override = "event.ingested"
 type = "eql"

@@ -79,6 +79,7 @@ tags = [
     "Performance: Normal",
     "vigilant.alerting.passthrough",
     "vigilant.alerting.exfil",
+    "vigilant.prefilter.trusted_ip",
 ]
 timestamp_override = "event.ingested"
 type = "query"

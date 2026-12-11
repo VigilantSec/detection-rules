@@ -81,7 +81,9 @@ tags = [
     "Platform: AWS",
     "Data Source: AWS CloudTrail",
     "Service: AWS Lambda",
-    "vigilant.unreviewed",
+    "vigilant.alerting.sensitive_environment_changes",
+    "vigilant.alerting.passthrough",
+    "vigilant.prefilter.trusted_ip",
 ]
 timestamp_override = "event.ingested"
 type = "query"
