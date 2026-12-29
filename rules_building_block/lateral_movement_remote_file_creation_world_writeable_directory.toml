@@ -38,6 +38,7 @@ tags = [
     "Rule Type: BBR",
     "Rule Type: New Terms",
     "Platform: macOS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "new_terms"

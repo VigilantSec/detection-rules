@@ -104,8 +104,3 @@ reference = "https://attack.mitre.org/techniques/T1537/"
 id = "TA0010"
 name = "Exfiltration"
 reference = "https://attack.mitre.org/tactics/TA0010/"
-
-[rule.alert_suppression]
-group_by = ["cloud.account.id", "user.name", "event.action"]
-duration = { value = 8, unit = "h" }
-missing_fields_strategy = "doNotSuppress"

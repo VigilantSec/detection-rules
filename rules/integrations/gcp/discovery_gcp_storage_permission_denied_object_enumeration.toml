@@ -94,6 +94,7 @@ tags = [
     "Rule Type: ES|QL",
     "Platform: GCP",
     "Service: GCP Cloud Storage",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "esql"

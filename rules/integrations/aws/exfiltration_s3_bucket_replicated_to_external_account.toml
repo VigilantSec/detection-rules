@@ -192,8 +192,3 @@ field_names = [
     "cloud.region",
     "aws.cloudtrail.request_parameters",
 ]
-
-[rule.alert_suppression]
-group_by = ["cloud.account.id", "user.name", "event.action"]
-duration = { value = 8, unit = "h" }
-missing_fields_strategy = "doNotSuppress"

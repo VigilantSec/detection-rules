@@ -97,6 +97,7 @@ tags = [
     "Data Source: Crowdstrike",
     "Rule Type: Event Correlation (EQL)",
     "Platform: Windows",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "eql"

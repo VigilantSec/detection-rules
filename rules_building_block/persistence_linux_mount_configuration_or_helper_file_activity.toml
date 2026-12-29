@@ -123,6 +123,7 @@ tags = [
     "Rule Type: Event Correlation (EQL)",
     "Rule Type: BBR",
     "Platform: Linux",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "eql"

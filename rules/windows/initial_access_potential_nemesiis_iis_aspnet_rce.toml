@@ -108,6 +108,7 @@ tags = [
     "Rule Type: ES|QL",
     "Service: IIS",
     "Vuln: CVE-2026-142748",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "esql"
