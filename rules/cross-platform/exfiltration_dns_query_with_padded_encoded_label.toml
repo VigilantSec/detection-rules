@@ -70,6 +70,7 @@ tags = [
     "Platform: Linux",
     "Platform: Windows",
     "Platform: macOS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "eql"

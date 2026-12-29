@@ -32,6 +32,7 @@ tags = [
     "Rule Type: BBR",
     "Rule Type: Event Correlation (EQL)",
     "Platform: macOS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "eql"

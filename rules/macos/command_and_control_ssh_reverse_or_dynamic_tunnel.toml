@@ -101,6 +101,7 @@ tags = [
     "Resources: Investigation Guide",
     "Threat: Protocol Tunneling",
     "Platform: macOS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "eql"

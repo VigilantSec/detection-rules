@@ -113,6 +113,7 @@ tags = [
     "Rule Type: Custom Query (KQL)",
     "Threat: Agentic Offensive Frameworks",
     "Threat: Web Application Attack",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "query"

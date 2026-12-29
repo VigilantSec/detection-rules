@@ -62,6 +62,7 @@ tags = [
     "Tactic: Persistence",
     "Rule Type: New Terms",
     "Resources: Investigation Guide",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "new_terms"

@@ -101,6 +101,7 @@ tags = [
     "Data Source: Elastic Defend",
     "Resources: Investigation Guide",
     "Rule Type: ES|QL",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "esql"

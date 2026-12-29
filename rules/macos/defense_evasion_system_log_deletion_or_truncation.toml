@@ -94,6 +94,7 @@ tags = [
     "Resources: Investigation Guide",
     "Rule Type: ES|QL",
     "Platform: macOS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "esql"

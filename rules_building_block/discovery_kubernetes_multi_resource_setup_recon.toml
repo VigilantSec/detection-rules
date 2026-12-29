@@ -43,6 +43,7 @@ tags = [
     "Platform: Kubernetes",
     "Domain: Containers",
     "Domain: Cloud",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "esql"
