@@ -66,6 +66,7 @@ tags = [
     "Rule Type: ES|QL",
     "Platform: GitHub",
     "Domain: SaaS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "esql"

@@ -27,6 +27,7 @@ tags = [
     "Rule Type: New Terms",
     "Platform: GitHub",
     "Domain: SaaS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "new_terms"

@@ -80,6 +80,7 @@ tags = [
     "Platform: GitHub",
     "Domain: SaaS",
     "Service: GitHub Actions",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "new_terms"
