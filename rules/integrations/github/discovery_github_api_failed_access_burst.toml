@@ -74,6 +74,7 @@ tags = [
     "Data Source: GitHub Audit Logs",
     "Rule Type: ES|QL",
     "Resources: Investigation Guide",
+    "vigilant.disabled",
 ]
 timestamp_override = "event.ingested"
 type = "esql"

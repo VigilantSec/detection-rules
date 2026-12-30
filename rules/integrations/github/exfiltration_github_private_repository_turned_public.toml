@@ -63,6 +63,7 @@ tags = [
     "Rule Type: Event Correlation (EQL)",
     "Platform: GitHub",
     "Domain: SaaS",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "eql"

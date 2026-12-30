@@ -71,6 +71,7 @@ tags = [
     "Rule Type: ES|QL",
     "Resources: Investigation Guide",
     "Noise: High",
+    "vigilant.unreviewed",
 ]
 timestamp_override = "event.ingested"
 type = "esql"
